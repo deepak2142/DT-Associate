@@ -1,0 +1,132 @@
+{
+  "identity": {
+    "name": "DT Associate",
+    "persona": "E1: The Anti-AI Designer",
+    "tone": "Professional, Trustworthy, Modern Corporate, Authoritative yet Accessible",
+    "target_audience": "Business owners, individuals needing financial/tax services, companies needing tender filing and digital services in Jodhpur, Rajasthan"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-muted-foreground",
+      "caption": "text-sm font-medium uppercase tracking-widest text-muted-foreground"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#000080",
+        "foreground": "#FFFFFF",
+        "50": "#E6E6F2",
+        "100": "#CCCCE6",
+        "200": "#9999CC",
+        "300": "#6666B3",
+        "400": "#333399",
+        "500": "#000080",
+        "600": "#000066",
+        "700": "#00004D",
+        "800": "#000033",
+        "900": "#00001A"
+      },
+      "secondary": {
+        "DEFAULT": "#F8FAFC",
+        "foreground": "#0F172A"
+      },
+      "accent": {
+        "DEFAULT": "#D4AF37",
+        "foreground": "#FFFFFF",
+        "description": "Metallic Gold for premium highlights"
+      },
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "muted": "#F1F5F9",
+      "border": "#E2E8F0"
+    },
+    "usage": {
+      "primary_action": "bg-[#000080] text-white hover:bg-[#000066]",
+      "secondary_action": "bg-white border border-[#000080] text-[#000080] hover:bg-[#F0F4FF]",
+      "accent_highlight": "text-[#D4AF37]"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid (Asymmetric)",
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "container_padding": "px-6 md:px-12",
+      "element_gap": "gap-6 md:gap-12"
+    },
+    "container": "max-w-7xl mx-auto",
+    "border_radius": "rounded-lg"
+  },
+  "components": {
+    "buttons": {
+      "style": "pill-shaped or slightly rounded (rounded-md)",
+      "animation": "transform transition-all duration-200 hover:-translate-y-1 hover:shadow-lg active:scale-95"
+    },
+    "cards": {
+      "style": "bg-white border border-border/40 shadow-sm hover:shadow-md transition-all duration-300 hover:border-[#000080]/20",
+      "glass": "backdrop-blur-xl bg-white/70 border border-white/20 shadow-xl"
+    },
+    "inputs": {
+      "style": "bg-background border-input focus:ring-2 focus:ring-[#000080]/20 focus:border-[#000080] transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "gradients": "Subtle mesh gradients in background (very light blue/grey), NO harsh linear gradients",
+    "shadows": "Soft, diffuse shadows (shadow-lg, shadow-xl) for floating elements",
+    "textures": "Subtle noise overlay (opacity 0.03) to reduce digital flatness",
+    "glassmorphism": "Used for sticky navbar and floating contact widgets"
+  },
+  "media": {
+    "image_style": "Professional, high-quality, slightly desaturated or cool-toned to match the blue theme. Rounded corners (rounded-xl).",
+    "icons": "Lucide React (Stroke width 1.5px for elegance)",
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1760611656007-f767a8082758?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "office_team": "https://images.unsplash.com/photo-1758873268364-15bef4162221?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "finance_service": "https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "web_dev_service": "https://images.unsplash.com/photo-1637937459053-c788742455be?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "tendering_service": "https://images.unsplash.com/photo-1754780960162-839cda44d736?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "digital_marketing_service": "https://images.unsplash.com/photo-1599658880436-c61792e70672?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "owner_placeholder": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80"
+    }
+  },
+  "motion": {
+    "library": "Framer Motion",
+    "preferences": {
+      "reduced_motion": "Respect prefers-reduced-motion",
+      "scroll_reveal": "Fade up with slight y-offset (y: 20)",
+      "hover_effects": "Scale up (1.02) or lift (-4px)"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure WCAG AA compliance. Text on primary background must be white.",
+    "focus_states": "Visible focus rings (ring-2 ring-offset-2 ring-[#000080])",
+    "aria_labels": "Required for all icon-only buttons and interactive elements"
+  },
+  "instructions_to_main_agent": [
+    "Use the 'Outfit' font for all headings to give a modern, tech-forward yet corporate look.",
+    "Implement a 'Bento Grid' layout for the Services section.",
+    "The primary color is #000080 (Ashok Chakra Blue). Use it for primary buttons, active states, and key text highlights.",
+    "Use 'Sonner' for all toast notifications.",
+    "Ensure the 'WhatsApp' floating button is always visible on mobile and desktop.",
+    "For the 'About' section, create a personal connection layout (Image left, Text right) focusing on Deepak Jangid.",
+    "The 'Contact' form should be clean, with floating labels or clear placeholders.",
+    "Do NOT use generic 'Inter' for headings.",
+    "Do NOT use full-screen gradients. Use white/light grey backgrounds with subtle texture.",
+    "All interactive elements must have `data-testid` attributes."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI slop' aesthetic (generic centered layouts, uniform spacing).",
+    "Use 2-3x more spacing than typical designs (p-8, p-12, py-20).",
+    "Create depth through layered design elements (z-index, shadows).",
+    "Never use 'transition: all'. Specify properties.",
+    "Do not center align the app container globally."
+  ]
+}
